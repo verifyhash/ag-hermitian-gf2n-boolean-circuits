@@ -1,0 +1,30 @@
+{
+  "title": "Algebraic-Geometry Zero-NOT Boolean Circuits and Explicit (U,V,W) Bilinear Decompositions for GF(2^16), GF(2^32), GF(2^64), AES-GCM GHASH / RFC 8452 POLYVAL (GF(2^128)), and GF(2^256) at AD=1",
+  "upload_type": "software",
+  "description": "<p>Twelve verified zero-NOT, zero-dead-gate straight-line Boolean circuits over {AND, XOR} and seven plain-text explicit (U, V, W) bilinear tensor decompositions instantiating Chudnovsky-Chudnovsky algebraic-geometry interpolation on maximal binary curves at AND-depth AD=1. Achieves 633 AND gates (AD=1, 19,897-19,981 total gates, GD=24) for GF(2^128) AES-GCM GHASH (standard & NIST SP 800-38D) and RFC 8452 POLYVAL via the genus-6 Hermitian curve H4: y^4+y=x^5 over GF(4) with shifted divisor G=64*P_inf+D_5 (-14.9% ANDs, -37.8% total gates, -36.8% GD vs 10.5281/zenodo.25110182); 297 AND gates (AD=1, 5,835 total, GD=20) for GF(2^64) via genus-2 C2: y^2+y=x^5 over GF(16) with shifted divisor G=14*P_inf+D_3 (-17.5% ANDs); 1,340 AND gates (AD=1, 79,237 total, GD=26) for GF(2^256) via genus-28 Hermitian H8: y^8+y=x^9 over GF(2); plus explicit zero-NOT instantiations matching published upper bounds for GF(2^16) (60 AND, 498 total, GD=15 via P^1/GF(4) CRT) and GF(2^32) (135 AND, 1,704 total, GD=18 via P^1/GF(16)), and five optimal-chain Itoh-Tsujii inverters (300A/AD=5 exhaustive, 945A/AD=7, 2,376A/AD=8, 6,330A/AD=10, 13,400A/AD=10). All AD=1 circuits and (U,V,W) tensors are algebraically proven exact over all 2^(2m) input pairs (up to 2^512 pairs), and gf216_inv is exhaustively proven over all 65,536 inputs.</p>",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Chudnovsky-Chudnovsky",
+    "Hermitian curve",
+    "algebraic geometry",
+    "bilinear complexity",
+    "tensor rank",
+    "AES-GCM",
+    "GHASH",
+    "POLYVAL",
+    "GF(2^128)",
+    "GF(2^64)",
+    "GF(2^256)",
+    "Boolean circuit",
+    "multiplicative complexity",
+    "AND-depth",
+    "MPC",
+    "FHE"
+  ],
+  "version": "1.0.0"
+}

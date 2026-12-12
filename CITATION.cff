@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these Algebraic-Geometry Binary-Field Boolean circuits (GF(2^16), GF(2^32), GF(2^64), AES-GCM GHASH, RFC 8452 POLYVAL, GF(2^256)), please cite this release."
+title: "Algebraic-Geometry Zero-NOT Boolean Circuits for GF(2^16), GF(2^32), GF(2^64), AES-GCM GHASH / POLYVAL (GF(2^128)), and GF(2^256) at AD=1 (633-AND GHASH & POLYVAL, 297-AND GF(2^64), 1,340-AND GF(2^256))"
+version: "1.0.0"
+date-released: "2026-12-12"
+authors:
+  - name: "VerifyHash"
+license: "MIT"
+repository-code: "https://github.com/verifyhash/ag-hermitian-gf2n-boolean-circuits"
